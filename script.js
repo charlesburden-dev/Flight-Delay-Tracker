@@ -44,15 +44,15 @@ function minuteWord(count) {
 function updateReport() {
   reportList.textContent = "";
   const delayedFlights =  flights.filter((flight) => {
-    return flight.WX === false && convertToMinutes(flight.AT) -                     convertToMinutes(flight.ST) > 0;
+    return flight.WX === false && convertToMinutes(flight.AT) - convertToMinutes(flight.ST) > 0;
   });
 
-  delayedFlights.sort((first, second) => convertToMinutes(first.AT) -             convertToMinutes(second.AT));
-  for (const flight of delayedFlights) {
-    reportList.innerHTML += `<li> ${flight.flight} - ${convertToMinutes(flight.AT) - convertToMinutes(flight.ST)} minutes delayed at ${flight.AT}</li>`;
+  delayedFlights.sort((first, second) => convertToMinutes(first.AT) - convertToMinutes(second.AT));
+  for (const lateFlight of delayedFlights) {
+    reportList.innerHTML += `<li> ${lateFlight.flight} - ${convertToMinutes(lateFlight.AT)} - ${convertToMinutes(lateFlight.ST)} ${minuteWord(convertToMinutes(lateFlight.AT) - convertToMinutes(lateFlight.ST))} delayed at ${lateFlight.AT}</li>`;
   }
-  summaryList.textContent = `${delayedFlights.length} flights delayed`;
-}
+  summaryList.textContent = `${delayedFlights.length} flights delayed`
+};
 
 updateReport();
 
