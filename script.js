@@ -16,6 +16,16 @@ const flights = [
   { flight: "UAL895", Departure: "KLAX", WX: false, ST: 1635, AT: 1635 },
 ];
 
+const reportList = document.getElementById("report");
+const summaryList = document.getElementById("summary");
+const flightInput = document.getElementById("flightId");
+const departure = document.getElementById("departure");
+const wx = document.getElementById("wx");
+const ST = document.getElementById("ST");
+const AT = document.getElementById("AT");
+const wxError = document.getElementById("wx-error");
+const addForm = document.getElementById("add-form");
+
 function convertToMinutes(time) {
   const hours = Math.floor(time / 100);
   const minutes = time % 100;
@@ -36,19 +46,7 @@ function updateReport() {
   summaryList.textContent = `${delayedFlights.length} flights delayed`;
 }
 
-const reportList = document.getElementById("report");
-const summaryList = document.getElementById("summary");
-
 updateReport();
-
-const flightInput = document.getElementById("flightId");
-const departure = document.getElementById("departure");
-const wx = document.getElementById("wx");
-const ST = document.getElementById("ST");
-const AT = document.getElementById("AT");
-
-const wxError = document.getElementById("wx-error")
-const addForm = document.getElementById("add-form");
 
 addForm.addEventListener("submit", (event) => {
   event.preventDefault()
