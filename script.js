@@ -33,6 +33,14 @@ function convertToMinutes(time) {
   return (hours * 60) + minutes;
 }
 
+function minuteWord(count) {
+  if (count === 1) {
+    return "minute";
+  } else {
+    return "minutes";
+  }
+}
+
 function updateReport() {
   reportList.textContent = "";
   const delayedFlights =  flights.filter((flight) => {
