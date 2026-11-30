@@ -8,7 +8,7 @@ Flights are being delayed. I want a list of all flights that weren't delayed due
 
 ## How to run it
 
-1. Open the [live page](https://charlesburden-dev.github.io/Flight-Delay-Tracker/). Or click Code, then Download ZIP, unzip it, and open index.html in your browser.
+1. Open the [live page](https://charlesburden-dev.github.io/flight-delay-tracker/). Or click Code, then Download ZIP, unzip it, and open index.html in your browser.
 2. The list of flights already logged for the day are listed below the "Flight Delay Tracker".
 3. Any additional flight landing at the airport can be entered and added to the tracker if a delay is incurred not related to weather.
 
