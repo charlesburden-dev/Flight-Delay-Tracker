@@ -16,16 +16,16 @@ Flights are being delayed. I want a list of all flights that weren't delayed due
 
 Fight Delay Tracker
 
-SWA1294 - 6 minutes delayed. Actual arrival: 1001
-DAL555 - 2 minutes delayed. Actual arrival: 1207
-UAL777 - 1 minute delayed. Actual arrival: 1501
+-SWA1294 - 6 minutes delayed. Actual arrival: 1001
+-DAL555 - 2 minutes delayed. Actual arrival: 1207
+-UAL777 - 1 minute delayed. Actual arrival: 1501
 
 When adding a flight, for example TEST123, departed KLAX, no WX, scheduled arrival 1600, actual arrival 1601, click add, and the new list should read...
 
-SWA1294 - 6 minutes delayed. Actual arrival: 1001
-DAL555 - 2 minutes delayed. Actual arrival: 1207
-UAL777 - 1 minute delayed. Actual arrival: 1501
-TEST123 - 1 minute delayed. Actual arrival: 1601
+-SWA1294 - 6 minutes delayed. Actual arrival: 1001
+-DAL555 - 2 minutes delayed. Actual arrival: 1207
+-UAL777 - 1 minute delayed. Actual arrival: 1501
+-TEST123 - 1 minute delayed. Actual arrival: 1601
 
 The list is sorted by time of actual arrival instead of total minutes delayed since this helps isolate congestion times better.
 
